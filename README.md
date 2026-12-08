@@ -9,7 +9,7 @@ For the past 7+ years I've shipped e-commerce, SaaS and IoT products for brands 
 | Project | What it does |
 |---|---|
 | [order-payment-platform](https://github.com/hasancetinn/order-payment-platform) | Event-driven microservices in Java 21 / Spring Boot 3: saga with compensation, transactional outbox, idempotent consumers, Kafka, Resilience4j and OpenTelemetry. |
-| [stractured-extractor](https://github.com/hasancetinn/stractured-extractor) | FastAPI service that turns emails, invoices and job postings into Pydantic-validated JSON with Gemini, retries on schema errors and scores every prompt change against an eval set. |
+| [structured-extractor](https://github.com/hasancetinn/structured-extractor) | FastAPI service that turns emails, invoices and job postings into Pydantic-validated JSON with Gemini, retries on schema errors and scores every prompt change against an eval set. |
 
 Spin up the whole order platform, with Kafka, Jaeger and Grafana, in one command:
 
